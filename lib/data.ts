@@ -16,9 +16,18 @@ export const EVENT = {
   partner: "Rahul Pets",
 };
 
-export const CONTACTS = [
+export const TEAM = [
+  { name: "Ajay Singh", role: "Chairman" },
   { name: "Rahul Singh", role: "President", phone: "7007050774" },
-  { name: "Rahul Ratan Maurya", role: "General Secretary", phone: "9335552233" },
+  { name: "Akash Singh", role: "Vice President" },
+  { name: "Rahul Ratan Maurya", role: "General Secretary & Show Secretary", phone: "9335552233" },
+];
+
+export const CONTACTS = TEAM.filter((p): p is typeof TEAM[number] & { phone: string } => Boolean(p.phone));
+
+export const JUDGES = [
+  { name: "V. P. Yadav", role: "All Breed Judge" },
+  { name: "Amar Singh Rajpoot", role: "All Breed Judge" },
 ];
 
 // Primary number used for WhatsApp registrations / inquiries
@@ -191,6 +200,7 @@ export const CATALOGUE_ADS = [
 
 export const VIDEOS = [
   { src: "/videos/announcement.mp4", poster: "/images/announcement-poster.jpg", title: "Official Announcement", caption: "3rd & 4th All Breed Championship" },
+  { src: "/videos/dog-reel.mp4", poster: "/images/dog-reel-poster.jpg", title: "Grand Show Reel", caption: "AUC Grand Dog Show 2026" },
   { src: "/videos/grand-show.mp4", poster: "/images/grand-show-poster.jpg", title: "Grand Show Invite", caption: "Join us on 20th December" },
   { src: "/videos/interview.mp4", poster: "/images/interview-poster.jpg", title: "On the Ground", caption: "Voices from the dog community" },
 ];
@@ -282,11 +292,15 @@ export const GALLERY: GalleryItem[] = [
   p("trophy-stage-wide", "Prize table", "Trophies"),
   p("organiser-trophies", "Ready for prize-giving", "Trophies"),
   // Posters & downloads (upcoming show)
-  { src: "/images/poster-portrait-2026.jpg", title: "Grand Dog Show 2026 — Poster", category: "Posters", w: 1024, h: 1536 },
-  { src: "/images/poster-landscape-2026.jpg", title: "Grand Dog Show 2026 — Banner", category: "Posters", w: 1280, h: 853 },
+  { src: "/images/poster-judges-2026.jpg", title: "Official Poster — Judges Edition", category: "Posters", w: 1024, h: 1536 },
+  { src: "/images/poster-india-gate-2026.jpg", title: "Grand Dog Show 2026 — India Gate", category: "Posters", w: 1024, h: 1536 },
+  { src: "/images/poster-gsd-night-2026.jpg", title: "Grand Dog Show 2026 — Night Edition", category: "Posters", w: 1024, h: 1536 },
+  { src: "/images/poster-palace-2026.jpg", title: "Grand Dog Show 2026 — Palace Edition", category: "Posters", w: 1024, h: 1536 },
+  { src: "/images/poster-landscape-2026.jpg", title: "Grand Dog Show 2026 — Team Banner", category: "Posters", w: 1280, h: 853 },
+  { src: "/images/poster-portrait-2026.jpg", title: "Grand Dog Show 2026 — Official Poster", category: "Posters", w: 1024, h: 1536 },
+  { src: "/images/poster-main.jpeg", title: "Official Poster", category: "Posters", w: 1024, h: 1536 },
   { src: "/images/cat-fashion-show-poster.jpg", title: "AUC Cat Fashion Show", category: "Posters", w: 853, h: 1280 },
   { src: "/images/stall-booking-poster.jpg", title: "Book Your Stall", category: "Posters", w: 1199, h: 1312 },
-  { src: "/images/poster-main.jpeg", title: "Official Poster", category: "Posters", w: 1024, h: 1536 },
   { src: "/images/event-layout.jpeg", title: "Event Layout & Plan", category: "Posters", w: 1280, h: 853 },
   { src: "/images/poster-hindi.jpeg", title: "Show Guide (Hindi)", category: "Posters", w: 1024, h: 1536 },
   { src: "/images/sponsorship.jpeg", title: "Sponsorship Tariff", category: "Posters", w: 1199, h: 1312 },
@@ -469,7 +483,10 @@ export const FAQ_GROUPS = [
 
 export const PRESS_KIT = [
   { title: "AUC Logo", src: "/images/logo-transparent.png", file: "AUC-Logo.png", type: "PNG" },
-  { title: "Official Poster 2026", src: "/images/poster-portrait-2026.jpg", file: "AUC-Grand-Dog-Show-2026-Poster.jpg", type: "JPG" },
+  { title: "Official Poster 2026", src: "/images/poster-judges-2026.jpg", file: "AUC-Grand-Dog-Show-2026-Poster.jpg", type: "JPG" },
+  { title: "Judges Edition Poster", src: "/images/poster-india-gate-2026.jpg", file: "AUC-Grand-Dog-Show-2026-India-Gate.jpg", type: "JPG" },
+  { title: "Night Edition Poster", src: "/images/poster-gsd-night-2026.jpg", file: "AUC-Grand-Dog-Show-2026-Night.jpg", type: "JPG" },
+  { title: "Palace Edition Poster", src: "/images/poster-palace-2026.jpg", file: "AUC-Grand-Dog-Show-2026-Palace.jpg", type: "JPG" },
   { title: "Event Banner (Landscape)", src: "/images/poster-landscape-2026.jpg", file: "AUC-Grand-Dog-Show-2026-Banner.jpg", type: "JPG" },
   { title: "Event Layout & Plan", src: "/images/event-layout.jpeg", file: "AUC-Event-Layout.jpeg", type: "JPEG" },
   { title: "Cat Fashion Show Poster", src: "/images/cat-fashion-show-poster.jpg", file: "AUC-Cat-Fashion-Show.jpg", type: "JPG" },

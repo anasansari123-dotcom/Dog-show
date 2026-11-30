@@ -19,13 +19,16 @@ function VideoCard({ v, i }: { v: (typeof VIDEOS)[number]; i: number }) {
     setPlaying(false);
   };
 
+  const tilt = i === 0 || i === 3 ? (i === 0 ? -4 : 4) : 0;
+  const lift = i === 1 || i === 2 ? -24 : 0;
+
   return (
     <motion.div
-      initial={{ opacity: 0, y: 80, rotate: i === 1 ? 0 : i === 0 ? -4 : 4 }}
-      whileInView={{ opacity: 1, y: i === 1 ? -30 : 0 }}
+      initial={{ opacity: 0, y: 80, rotate: tilt }}
+      whileInView={{ opacity: 1, y: lift }}
       viewport={{ once: true, margin: "-60px" }}
-      transition={{ duration: 0.9, delay: i * 0.15, ease: [0.22, 1, 0.36, 1] }}
-      whileHover={{ y: i === 1 ? -42 : -12, rotate: 0 }}
+      transition={{ duration: 0.9, delay: i * 0.12, ease: [0.22, 1, 0.36, 1] }}
+      whileHover={{ y: lift - 12, rotate: 0 }}
       onMouseEnter={play}
       onMouseLeave={pause}
       className="group relative mx-auto aspect-[9/16] w-full max-w-[300px] overflow-hidden rounded-[2rem] border-4 border-white/10 bg-black shadow-2xl transition-[border-color] hover:border-gold/70"
@@ -95,7 +98,7 @@ export default function Videos({ light = false }: { light?: boolean }) {
           title={<>Moments from the <span className={light ? "text-brand-gradient" : "text-gold-gradient"}>Ring</span></>}
           subtitle="Hover or tap to play. Turn on sound for the full experience."
         />
-        <div className="grid gap-10 pt-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 pt-6 sm:grid-cols-2 lg:grid-cols-4">
           {VIDEOS.map((v, i) => (
             <VideoCard key={v.src} v={v} i={i} />
           ))}

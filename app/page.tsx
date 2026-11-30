@@ -1,6 +1,7 @@
 import CtaBand from "@/components/CtaBand";
 import Hero from "@/components/Hero";
 import HomeExplore from "@/components/HomeExplore";
+import Judges from "@/components/Judges";
 import Marquee from "@/components/Marquee";
 import PastHighlights from "@/components/PastHighlights";
 import Videos from "@/components/Videos";
@@ -11,6 +12,7 @@ export default function Home() {
       <Hero />
       <Marquee />
       <HomeExplore />
+      <Judges />
       <PastHighlights />
       <Videos />
       <CtaBand />

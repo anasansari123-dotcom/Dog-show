@@ -16,7 +16,7 @@ export default function GalleryPage() {
         eyebrow="Gallery"
         title={<>Gallery & <span className="text-gold-gradient">Videos</span></>}
         subtitle="Ring action, winners, ceremonies and trophies from our last show — plus every official poster to view, download and share."
-        image="/images/past-show/stage-trophies-wide.jpg"
+        image="/images/poster-judges-2026.jpg"
       />
       <Gallery />
       <Videos />

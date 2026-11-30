@@ -15,7 +15,7 @@ export default function ParticipatePage() {
         eyebrow="Participate"
         title={<>Bring Your <span className="text-gold-gradient">Best Friend</span></>}
         subtitle="No pedigree or training required — every dog and every owner is welcome on our stage."
-        image="/images/poster-hindi.jpeg"
+        image="/images/poster-palace-2026.jpg"
       />
       <Participate />
       <CtaBand />

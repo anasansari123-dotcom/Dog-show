@@ -16,10 +16,10 @@ const QUICK = [
 
 const PAGES = [
   { href: "/about", title: "About AUC", text: "Our foundation, founder & mission of universal care.", image: "/images/founder.jpeg", pos: "object-top", accent: "from-auc-green" },
-  { href: "/event", title: "Event & Venue", text: "Schedule, facilities, layout plan and directions.", image: "/images/event-layout.jpeg", pos: "object-center", accent: "from-auc-blue" },
-  { href: "/participate", title: "Participate", text: "Categories, rules, FAQs & handler facility.", image: "/images/poster-hindi.jpeg", pos: "object-top", accent: "from-auc-amber" },
+  { href: "/event", title: "Event & Venue", text: "Schedule, facilities, layout plan and directions.", image: "/images/poster-india-gate-2026.jpg", pos: "object-center", accent: "from-auc-blue" },
+  { href: "/participate", title: "Participate", text: "Categories, rules, FAQs & handler facility.", image: "/images/poster-palace-2026.jpg", pos: "object-top", accent: "from-auc-amber" },
   { href: "/sponsorship", title: "Sponsorship", text: "Packages from ₹5,000 to ₹2,50,000 for brands.", image: "/images/sponsorship.jpeg", pos: "object-top", accent: "from-[#7a1426]" },
-  { href: "/gallery", title: "Gallery & Videos", text: "Photos from our last show, posters & videos.", image: "/images/past-show/gsd-stacked.jpg", pos: "object-center", accent: "from-auc-green" },
+  { href: "/gallery", title: "Gallery & Videos", text: "Photos from our last show, posters & videos.", image: "/images/poster-gsd-night-2026.jpg", pos: "object-center", accent: "from-auc-green" },
   { href: "/contact#register", title: "Register Now", text: "Send your entry online in under 2 minutes.", image: "/images/entry-form.jpeg", pos: "object-top", accent: "from-auc-blue" },
 ];
 

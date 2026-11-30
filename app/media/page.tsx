@@ -16,7 +16,7 @@ export default function MediaPage() {
         eyebrow="Media"
         title={<>Media & <span className="text-gold-gradient">Press</span></>}
         subtitle="Watch our videos, download the press kit and get in touch to cover the show."
-        image="/images/poster-landscape-2026.jpg"
+        image="/images/poster-gsd-night-2026.jpg"
       />
       <Videos light />
       <MediaKit />

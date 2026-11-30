@@ -11,7 +11,7 @@ const accreditation = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponen
   "Hello AUC Team, I'm from the media and would like to cover the AUC Grand Dog Show 2026 (20 December). Name / Organisation:",
 )}`;
 
-const secretary = CONTACTS.find((c) => c.role === "General Secretary") ?? CONTACTS[0];
+const secretary = CONTACTS.find((c) => c.role.includes("General Secretary")) ?? CONTACTS[0];
 
 export default function MediaKit() {
   return (
